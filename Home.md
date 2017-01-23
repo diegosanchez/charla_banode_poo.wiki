@@ -5,9 +5,9 @@
 
 En JavaScript no es necesario contar con clases para tener comportamiento polimorfo.  Esto lo podemos lograr configurando el ```__proto__``` de cada uno de los objetos.
 
-Existe un concepto similar a las ```Clases``` en lenguajes tipados (ya sean de tipado estático o dinámico) que es la función como constructor y su propiedad ```prototype``` como futuro objeto ```__proto__```. 
+Existe un concepto similar a las *Clases* en lenguajes tipados (ya sean de tipado estático o dinámico) que es la función como constructor y su propiedad ```prototype``` como futuro objeto ```__proto__```. 
 
-Más allá del mecanísmo de polimorfísmo lo importartante el el concepto de **Entidad de negocio** y su **contrato asociado**.
+Más allá del mecanísmo de polimorfísmo lo importartante es el concepto de **Entidad de negocio** y su **contrato asociado**.
 
 Utilizando este mecanismo pudímos exteneder el contrato de los array para aplicar el principio de diseño [Don't Tell Ask](https://martinfowler.com/bliki/TellDontAsk.html):
 
